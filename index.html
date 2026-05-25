@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vansh Iron — Find Us</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #0a0f0a;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Outfit', sans-serif;
+    padding: 24px;
+  }
+
+  .card {
+    background: #111a11;
+    border: 1px solid rgba(180,140,60,0.25);
+    border-radius: 20px;
+    padding: 40px 32px;
+    max-width: 380px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 0 60px rgba(0,0,0,0.6), 0 0 30px rgba(80,120,60,0.08);
+  }
+
+  .logo-hex {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 20px;
+    background: linear-gradient(135deg, #1a2e1a, #243324);
+    border: 2px solid rgba(180,140,60,0.4);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px;
+    color: #d4a853;
+    letter-spacing: 1px;
+  }
+
+  h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 36px;
+    letter-spacing: 3px;
+    color: #e8e4d0;
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+
+  .tagline {
+    font-size: 12px;
+    font-weight: 500;
+    color: #d4a853;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 32px;
+  }
+
+  .divider {
+    border: none;
+    border-top: 1px solid rgba(180,140,60,0.2);
+    margin: 0 0 32px;
+  }
+
+  .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    padding: 16px 20px;
+    border-radius: 12px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    border: none;
+    margin-bottom: 14px;
+  }
+
+  .btn-maps {
+    background: linear-gradient(135deg, #1e6e3a, #155a2f);
+    color: #fff;
+    border: 1px solid rgba(80,180,100,0.3);
+  }
+
+  .btn-maps:active { transform: scale(0.98); }
+
+  .btn-website {
+    background: transparent;
+    color: #d4a853;
+    border: 1px solid rgba(180,140,60,0.4);
+  }
+
+  .btn-website:active { transform: scale(0.98); }
+
+  .btn svg {
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+  }
+
+  .address {
+    margin-top: 28px;
+    font-size: 12px;
+    color: #5a6e5a;
+    line-height: 1.7;
+    letter-spacing: 0.3px;
+  }
+
+  .address strong {
+    color: #7a906a;
+    display: block;
+    margin-bottom: 4px;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="logo-hex">VI</div>
+  <h1>VANSH IRON</h1>
+  <p class="tagline">Iron &amp; Steel Dealers</p>
+  <hr class="divider">
+
+  <a class="btn btn-maps" href="https://maps.app.goo.gl/REPLACE_WITH_REAL_MAPS_LINK" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+    </svg>
+    Find Us on Google Maps
+  </a>
+
+  <a class="btn btn-website" href="https://www.vanshiron.com" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/>
+      <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+    </svg>
+    Visit Our Website
+  </a>
+
+  <div class="address">
+    <strong>Address</strong>
+    7-66/9/A, Sy. No. 114, Main Road<br>
+    Palmakole, Shamshabad (Mdl.)<br>
+    R.R. District, Hyderabad — 509325 (T.S.)
+  </div>
+</div>
+
+</body>
+</html>
